@@ -87,6 +87,29 @@ skills:
       - TFS
       - Subversion
 work:
+  - name: Knowit Core Syd AB
+    location: Malmö
+    # description:
+    position: Senior konsult
+    # url:
+    startDate: 2026-01-12
+    # endDate:
+    # summary:
+    highlights:
+      - Arbetar som senior konsult inom systemutveckling med .NET, Azure och molnbaserade lösningar.
+      - Utvecklar och underhåller integrationslösningar, webbapplikationer och Azure-infrastruktur i nära samarbete med kundens utvecklingsteam.
+  - name: Almi AB
+    location: Stockholm
+    # description:
+    position: Senior systemutvecklare
+    # url:
+    startDate: 2026-01-26
+    endDate: 2026-11-25
+    # summary:
+    highlights:
+      - Utvecklade och underhöll .NET-, Blazor- och Azure-lösningar för låneansökningar och elektronisk signering.
+      - Implementerade integrationsplattform och API-infrastruktur med .NET-mikrotjänster, Azure API Management, Bicep och Azure Functions.
+      - Använde AI-assisterad utveckling med Claude Code för analys, specifikation, implementation, tester, dokumentation och leverans.
   - name: iCore Solutions AB
     location: Göteborg
     # description:
